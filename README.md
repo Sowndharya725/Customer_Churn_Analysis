@@ -32,9 +32,7 @@ The project uses Python, SQL, and Power BI to transform raw customer data into m
 6. Business Insights – Identified churn patterns and developed customer retention recommendations.
 
 ## 📊 Dashboard 1 – Customer Churn Overview
-
-![Customer Churn Overview]()Customer Churn Analysis .png
-
+![Customer Churn Analysis](Customer%20Churn%20Analysis%20.png)
 ### Key Performance Indicators
 
 - Total Customers: 7,032
@@ -53,7 +51,7 @@ The project uses Python, SQL, and Power BI to transform raw customer data into m
 
 ## 📈 Dashboard 2 – Customer Retention & Risk Analysis
 
-![Customer Retention Analysis](Retention & Risk.png)
+![Retention and Risk Analysis](Retention%20%26%20Risk.png)
 
 ### Key Analysis
 
