@@ -33,7 +33,7 @@ The project uses Python, SQL, and Power BI to transform raw customer data into m
 
 ## 📊 Dashboard 1 – Customer Churn Overview
 
-![Customer Churn Overview](screenshots/dashboard-overview.png)
+![Customer Churn Overview]()Customer Churn Analysis .png
 
 ### Key Performance Indicators
 
@@ -53,7 +53,7 @@ The project uses Python, SQL, and Power BI to transform raw customer data into m
 
 ## 📈 Dashboard 2 – Customer Retention & Risk Analysis
 
-![Customer Retention Analysis](screenshots/retention-analysis.png)
+![Customer Retention Analysis](Retention & Risk.png)
 
 ### Key Analysis
 
