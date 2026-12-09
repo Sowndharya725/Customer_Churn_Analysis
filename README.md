@@ -1,96 +1,94 @@
-Customer Churn Analysis — Telecom Retention Dashboard (Power BI)
-An interactive, two-page Power BI dashboard designed to analyze telecom customer churn, identify high-risk customer segments, and support retention decision-making using a dark navy and vibrant accent theme.
+# 📊 Customer Churn Analysis – Telecom Customer Retention Dashboard
 
-## Dashboard Preview
+## 📌 Project Overview
 
-### Page 1: Customer Churn Analysis
-![Customer Churn Analysis Dashboard - Page 1](./Customer%20Churn%20Analysis.png)
+Customer Churn Analysis is a data analytics project focused on understanding customer behavior, identifying churn patterns, and discovering the key factors contributing to customer attrition in the telecom industry.
 
-### Page 2: Retention & Risk
-![Retention & Risk Dashboard - Page 2](./Retention%20%26%20risk.png)
+The project uses Python, SQL, and Power BI to transform raw customer data into meaningful business insights through data cleaning, exploratory data analysis, SQL queries, and interactive dashboards.
+
+## 🎯 Project Objectives
+
+- Analyze customer churn patterns and behavior.
+- Identify customers at high risk of leaving.
+- Understand the impact of contract types and payment methods on churn.
+- Analyze customer tenure and monthly charges.
+- Provide actionable recommendations to improve customer retention.
+
+## 🛠️ Tools & Technologies
+
+- **Python:** Data Cleaning, Data Preprocessing, Exploratory Data Analysis
+- **Libraries:** Pandas, NumPy, Matplotlib, Seaborn
+- **SQL:** SQLite, Data Analysis, Aggregations, Grouping
+- **Power BI:** Interactive Dashboards, DAX Measures, Data Visualization
+- **Dataset:** IBM Telco Customer Churn Dataset
+
+## 🔄 Project Workflow
+
+1. Data Collection – Imported the telecom customer churn dataset.
+2. Data Cleaning – Handled missing values, duplicate records, and data type conversions using Python.
+3. Exploratory Data Analysis – Analyzed churn distribution, contract types, internet services, tenure, and monthly charges.
+4. SQL Analysis – Performed customer segmentation and churn analysis using SQL queries.
+5. Dashboard Development – Built an interactive two-page Power BI dashboard.
+6. Business Insights – Identified churn patterns and developed customer retention recommendations.
+
+## 📊 Dashboard 1 – Customer Churn Overview
+
+![Customer Churn Overview](screenshots/dashboard-overview.png)
+
+### Key Performance Indicators
+
+- Total Customers: 7,032
+- Churned Customers: 1,869
+- Active Customers: 5,163
+- Churn Rate: 26.58%
+
+### Visualizations
+
+- Total Customers and Churned Customers by Tenure
+- Churn Rate by Contract Type
+- Churned Customers by Internet Service
+- Churned Customers by Payment Method
+- Churned Customers by Senior Citizen Status
+- Average Monthly Charges by Churn Status
+
+## 📈 Dashboard 2 – Customer Retention & Risk Analysis
+
+![Customer Retention Analysis](screenshots/retention-analysis.png)
+
+### Key Analysis
+
+- Customer Risk Segmentation – High Risk, Medium Risk, and Low Risk.
+- Churn Analysis by Tenure Group.
+- Churned Customers Percentage by Gender.
+- Monthly Charges Comparison by Churn Status.
+- Contract-wise Churn Analysis.
+- Payment Method-based Churn Analysis.
+
+## 💡 Business Recommendations
+
+- Encourage month-to-month customers to move to yearly contracts through retention offers.
+- Promote automatic payment methods among customers using electronic checks.
+- Prioritize retention campaigns for customers with shorter tenure.
+- Focus on high-risk customer segments with personalized offers.
+- Improve customer engagement to reduce churn and increase long-term retention.
+
+## 📌 Key Learnings
+
+- Practical experience in data cleaning and exploratory data analysis.
+- Improved SQL querying and customer segmentation skills.
+- Hands-on experience building interactive Power BI dashboards.
+- Understanding of customer churn behavior and business intelligence.
+- Translating analytical findings into actionable business recommendations.
+
+## 👩‍💻 Author
+
+**Sowndharya S**
+
+Aspiring Data Analyst
+
+- GitHub: [Sowndharya725](https://github.com/Sowndharya725)
+- LinkedIn: [Sowndharya](https://linkedin.com/in/sowndharya7)
 
 ---
-Executive Summary (Key Metrics)
-Total Customers: 7,032
 
-Churned Customers: 1,869
-
-Active Customers: 5,163
-
-Overall Churn Rate: 26.58%
-
-Dashboard Structure
-Page 1: Customer Churn Analysis
-Provides a high-level overview of customer retention across contracts, tenure, internet services, payment methods, demographics, and risk tiers.
-
-Top Bar and Navigation: Contract Type slicer (All, Month-to-month, One year, Two year), Home Page and Next page navigation buttons, and a reset/refresh control.
-
-KPI Cards: Total Customers (7032), Churned Customers (1869), Active Customers (5163), and Churn Rate (26.58%).
-
-Total Customer and Churned Customers By Tenure: Tracks customer volume and churn trends across tenure.
-
-Churn Rate % By Contract: Highlights Month-to-month (1655) as the primary source of churn compared to One year (166) and Two year (48).
-
-Churned Customers By InternetService: Donut breakdown showing Fiber optic (69.4%) accounting for the largest share of churn, followed by DSL (24.56%) and No (6.05%).
-
-Churned Customers By PaymentMethod: Shows Electronic check leading in churned customers ahead of Mailed check, Bank transfer (automatic), and Credit card (automatic).
-
-Churned Customers % By SeniorCitizen: Compares churn distribution across senior (1) and non-senior (0) segments.
-
-Total Customers and Churn Rate Text By RiskLevel: Visualizes customer distribution across Medium Risk (Amber), Low Risk (Green), and High Risk (Red).
-
-Page 2: Retention and Risk
-Focuses on deeper churn drivers, pricing and tenure behavior, risk segmentation, and actionable retention strategies.
-
-KPI Summary Strip: Consistent top navigation and KPI cards (7032, 1869, 5163, 26.58%).
-
-Monthly Charges vs Churn: Compares average monthly charges for churned (Yes) vs. retained (No) customers.
-
-Count of Churn Rate By Tenure Group: Breaks down churn volume across tenure buckets (49+ Months, 0-12 Months, 25-48 Months, 13-24 Months).
-
-Churned Customers % By Gender: Donut view comparing Female and Male churn shares.
-
-Customer Risk Segmentation Table: Summarizes Total Customers and Churned Customers by RiskLevel:
-
-High Risk: 856 total customers | 591 churned
-
-Medium Risk: 3,487 total customers | 1,093 churned
-
-Low Risk: 2,689 total customers | 185 churned
-
-Total: 7,032 total customers | 1,869 churned
-
-Business Recommendations:
-
-Move Month-to-month users to yearly plans with offers.
-
-Encourage Electronic check users to switch to Auto-pay.
-
-Prioritize support for 0-12 months and Fiber optic users.
-
-Risk Segmentation and Key Insights
-Contract Sensitivity: Month-to-month subscribers churn at a significantly higher rate than long-term contract holders.
-
-Payment Friction: Electronic check users experience noticeably higher churn than automatic payment users.
-
-Early Lifecycle and Broadband: New customers (0-12 months) and Fiber optic users require proactive onboarding, service reliability, and value reinforcement.
-
-Risk Logic:
-
-High Risk: Month-to-month contract, tenure <= 12 months, and monthly charges > $70
-
-Medium Risk: Moderate tenure or contract exposure
-
-Low Risk: Long-tenured or lower-risk customer profiles
-
-Visual Theme and Design Notes
-Color Palette: Dark canvas and card aesthetic paired with Blue (#2196F3), Purple (#8B5CF6), Green (#10B981), Amber (#F59E0B), and Red (#EF4444) accents.
-
-DAX and Modeling: Custom DAX measures (Total Customers, Churned Customers, Active Customers, Churn Rate, Churn Rate Text) and Tenure Group segmentation.
-
-How to Use
-Open the .pbix file in Power BI Desktop.
-
-Use the Contract Type slicer at the top to filter visuals dynamically across the report.
-
-Click Next page or Home Page (using Ctrl + Click in Power BI Desktop) to switch between Customer Churn Analysis and Retention and risk.
+⭐ If you find this project useful, feel free to explore the repository and share your feedback.
