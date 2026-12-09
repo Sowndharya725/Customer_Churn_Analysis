@@ -51,7 +51,7 @@ The project uses Python, SQL, and Power BI to transform raw customer data into m
 
 ## 📈 Dashboard 2 – Customer Retention & Risk Analysis
 
-![Retention and Risk Analysis](Retention%20%26%20Risk.png)
+![Customer Retention and Risk Analysis](https://github.com/Sowndharya725/Customer_Churn_Analysis/blob/main/Retention%20%26%20risk.png)
 
 ### Key Analysis
 
